@@ -1,0 +1,4 @@
+Max Heap Top: 20
+Max Heap Top after pop: 10
+Min Heap Top: 5
+Min Heap Top after pop: 10
